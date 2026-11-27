@@ -1,0 +1,61 @@
+{
+  "initial_sqrt_price": {"numerator": 2, "denominator": 1},
+  "events": [
+    {
+      "type": "open",
+      "position_id": "LP-A",
+      "owner": "alice",
+      "sqrt_price_lower": {"numerator": 1, "denominator": 1},
+      "sqrt_price_upper": {"numerator": 3, "denominator": 1},
+      "liquidity": 100
+    },
+    {
+      "type": "open",
+      "position_id": "LP-B",
+      "owner": "bob",
+      "sqrt_price_lower": {"numerator": 1, "denominator": 2},
+      "sqrt_price_upper": {"numerator": 1, "denominator": 1},
+      "liquidity": 40
+    },
+    {
+      "type": "open",
+      "position_id": "LP-C",
+      "owner": "carol",
+      "sqrt_price_lower": {"numerator": 1, "denominator": 4},
+      "sqrt_price_upper": {"numerator": 1, "denominator": 2},
+      "liquidity": 20
+    },
+    {
+      "type": "swap",
+      "budget": 200,
+      "min_amount_out": 120,
+      "fee_rate": {"numerator": 1, "denominator": 10},
+      "sqrt_price_limit": {"numerator": 1, "denominator": 2}
+    },
+    {
+      "type": "swap",
+      "budget": 50,
+      "min_amount_out": 5,
+      "fee_rate": "1/10",
+      "sqrt_price_limit": "1/4"
+    },
+    {
+      "type": "claim",
+      "position_id": "LP-A",
+      "owner": "alice",
+      "token": 0
+    },
+    {
+      "type": "claim",
+      "position_id": "LP-B",
+      "owner": "bob",
+      "token": 0
+    },
+    {
+      "type": "claim",
+      "position_id": "LP-C",
+      "owner": "carol",
+      "token": 0
+    }
+  ]
+}
